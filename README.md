@@ -1,3 +1,5 @@
+<a href="https://app.toughtongueai.com/collections/6777ff4b305e81f4d9832fee/?utm_source=github&utm_medium=banner&utm_campaign=pm-interview-handbook"><img src="assets/banner.png" alt="PM Interview Handbook: question bank, interview loop, videos and AI mock interviews" width="100%"></a>
+
 # PM Interview Handbook
 
 A free, open playbook for product manager interviews: product sense, metrics, root cause, A/B tests, estimation, strategy, technical, AI product sense and behavioral. Read it, then practice every round out loud with an AI interviewer.
