@@ -133,6 +133,11 @@ Long-form walkthroughs of real prompts, each with a matching mock:
 - [Google Photos storage estimation](https://www.toughtongueai.com/blog/estimation-pm-interview-google-photos-storage)
 - [Facebook Reactions A/B test](https://www.toughtongueai.com/blog/facebook-reactions-ab-testing-pm-interview)
 
+Two companion pages to use with this repo:
+
+- [PM interview question bank](https://www.pminterviewai.com/pm-interview-questions): search 4,300 questions by company and type, some with worked answers
+- [Daily guesstimate](https://www.pminterviewai.com/guesstimates): guess a number, then see the sum line by line
+
 More PM interview resources: [toughtongueai.com/pm-interview](https://www.toughtongueai.com/pm-interview/) and the older [pm-interview-prep-resources](https://github.com/ajitesh123/pm-interview-prep-resources) list.
 
 ---

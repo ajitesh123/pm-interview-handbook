@@ -21,6 +21,8 @@ Tip: write numbers in powers of ten and round to one significant figure while yo
 
 Guide: [reading/estimation.md](../reading/estimation.md)
 
+Warm up: [a new guesstimate every day](https://www.pminterviewai.com/guesstimates), with the working shown after you guess
+
 ---
 
 ## Questions
